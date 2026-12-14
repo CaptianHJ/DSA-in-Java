@@ -3,11 +3,12 @@ import java.util.Scanner;
 public class printTillN {
    
     public static void print(int N ,int i){
-        if (i > N){
-            return;
+        if(i>N){
+            return ;
         }
+
         System.out.println(i);
-        
+
         print(N,i+1);
 
     }
