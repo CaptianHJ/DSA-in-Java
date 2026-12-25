@@ -42,3 +42,8 @@ public class bubble_sort {
         }
     }
 }
+
+
+//Time Complexity:
+//best case: O(n)
+//avg, worst case: O(ⁿ² )

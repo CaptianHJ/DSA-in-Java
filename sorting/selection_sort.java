@@ -41,3 +41,8 @@ public class selection_sort {
     }
     
 }
+
+
+//Time Complexity:
+
+//best,avg, worst case: O(ⁿ² )
