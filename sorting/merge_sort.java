@@ -61,3 +61,6 @@ public class merge_sort {
           }
     }
 }
+
+
+//divide and merge
