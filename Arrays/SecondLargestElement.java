@@ -26,10 +26,11 @@ public class SecondLargestElement {
                 secondLargest = largest;
                 largest = arr[i];
             }
-            if(arr[i] > secondLargest && arr[i] != largest){
+            if(arr[i] > secondLargest && arr[i] < largest){
                 arr[i] = secondLargest;
                 
             }
+            
         }
 
         
